@@ -1,0 +1,1 @@
+* [Who uses zerolog](https://github.com/rs/zerolog/wiki/Who-uses-zerolog)
